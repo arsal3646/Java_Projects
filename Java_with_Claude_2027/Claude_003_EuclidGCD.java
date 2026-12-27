@@ -1,6 +1,6 @@
-// this is a bad version of Euclid's GCD algorithm in Java. 
-// Reason being, it gives wrong answer for negative integers or zero.
-// this is just for showing a very basic and unpolished version. We will improve in next version.
+// This is a basic version of Euclid's GCD algorithm in Java.
+// It gives the wrong answer for negative integers.
+// It is kept to show the first, unpolished version; the next version improves it.
 
 package Java_with_Claude_2027;      // in layman terms, this is like a folder where this class belongs
 
@@ -11,7 +11,7 @@ class Claude_003_EuclidGCD {
       Scanner scanner = new Scanner(System.in);
        
         int quotient, remainder;
-
+        
         System.out.println("Please enter first positive integer: ");
          int a = scanner.nextInt();
 
@@ -26,5 +26,7 @@ class Claude_003_EuclidGCD {
         }
         
         System.out.println("The GCD is: "+a);
+        scanner.close();
+           
     }
 }
