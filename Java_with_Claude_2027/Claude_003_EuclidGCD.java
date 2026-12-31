@@ -10,7 +10,7 @@ class Claude_003_EuclidGCD {
 // finding GCD of two positive integers using euclidean algorith for finding GCD
       Scanner scanner = new Scanner(System.in);
        
-        int quotient, remainder;
+        int remainder;
         
         System.out.println("Please enter first positive integer: ");
          int a = scanner.nextInt();
@@ -19,7 +19,7 @@ class Claude_003_EuclidGCD {
         int b = scanner.nextInt();
         
         while(b>0){
-        quotient = a/b; // quotient is int so it will ignore decimal parts. QUestion for claude? will this round up or down? i think i remember it will round down (i.e. floor) and if yes then is correct. In reality we dont need the quotient here but I want to just practice it
+        // quotient = a/b; // quotient is int so it will ignore decimal parts. QUestion for claude? will this round up or down? i think i remember it will round down (i.e. floor) and if yes then is correct. In reality we dont need the quotient here but I want to just practice it
          remainder = a % b; // i am stuck big time
          a = b;
             b = remainder;    

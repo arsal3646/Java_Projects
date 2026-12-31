@@ -13,7 +13,7 @@ class Claude_004_EuclidGCD_Robust {
 // finding GCD of two integers using euclidean algorith for finding GCD
       Scanner scanner = new Scanner(System.in);
        
-        int quotient, remainder;
+        int remainder;
         
         System.out.println("Please enter first integer: ");
          int a = Math.abs(scanner.nextInt());
