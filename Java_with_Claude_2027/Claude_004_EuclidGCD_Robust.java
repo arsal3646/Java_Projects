@@ -31,7 +31,7 @@ class Claude_004_EuclidGCD_Robust {
         
           
         
-         quotient = a/b; // quotient is int so it will ignore decimal parts. QUestion for claude? will this round up or down? i think i remember it will round down (i.e. floor) and if yes then is correct. In reality we dont need the quotient here but I want to just practice it
+         //quotient = a/b; // quotient is int so it will ignore decimal parts. QUestion for claude? will this round up or down? i think i remember it will round down (i.e. floor) and if yes then is correct. In reality we dont need the quotient here but I want to just practice it
          remainder = a % b;
          a = b;
             b = remainder;    
