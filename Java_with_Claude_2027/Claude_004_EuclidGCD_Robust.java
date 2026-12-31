@@ -10,7 +10,7 @@ package Java_with_Claude_2027;      // in layman terms, this is like a folder wh
 import java.util.*;
 class Claude_004_EuclidGCD_Robust {
     public static void main(String[] args) {
-// finding GCD of two positive integers using euclidean algorith for finding GCD
+// finding GCD of two integers using euclidean algorith for finding GCD
       Scanner scanner = new Scanner(System.in);
        
         int quotient, remainder;
@@ -24,7 +24,7 @@ class Claude_004_EuclidGCD_Robust {
         // while(b>0){.   // this was our original condition. We want to try another one for now
           if (a==0 && b==0) {
                 System.out.println("GCD is undefined for both numbers being zero.");
-                scanner.close();
+                
             }
           else {
             while(b!=0){   // make condition as long as b is not zero
@@ -37,17 +37,10 @@ class Claude_004_EuclidGCD_Robust {
             b = remainder;    
         }
         System.out.println("The GCD is: "+a);
-        scanner.close();
-        }
         
+        }
+        scanner.close();
 
-        // the below are just for testing the behavior of the modulo operator with negative numbers
-        System.out.println("The below are just for testing\n"+(-48 % 18));
-        System.out.println(18 % -12);
-        // 2. A hidden trap (optional, just for fun). 
-        // int can hold −2,147,483,648, but its positive twin doesn't fit. 
-        // So Math.abs(-2147483648) stays negative. 
-        // Try it once out of curiosity; nobody enters that number in real life. 
-        System.out.println(Math.abs(-2147483648));
+        
     }
 }
